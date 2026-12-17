@@ -1,0 +1,8 @@
+{
+  "name": "parley-voice-local-review",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"start": "node bridge.mjs", "test": "node --test tests/*.mjs"},
+  "license": "MIT"
+}

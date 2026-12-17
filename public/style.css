@@ -1,0 +1,18 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background:#10151e; color:#eef4ff }
+body { margin:0 }
+main { max-width:39rem; padding:clamp(1.1rem,6vw,4rem); margin:auto }
+h1 { font-size:clamp(2.1rem,7vw,3.65rem); margin:0; line-height:1.1 }
+h2 { font-size:1rem; margin:0 0 .65rem }
+p { line-height:1.5 }
+.label { color:#8bebc5; font-size:.8rem; font-weight:700; letter-spacing:.14em }
+.lede { font-size:1.125rem }
+.note { color:#bdcce1; padding:.85rem 1rem; background:#1a2434; border-left:3px solid #8bebc5; border-radius:.3rem; overflow-wrap:anywhere }
+.actions { display:flex; gap:.55rem; flex-wrap:wrap }
+button { padding:.65rem .85rem; border:1px solid #61728a; border-radius:.4rem; background:#26344a; color:inherit; font:inherit; cursor:pointer }
+#start:not(:disabled) { background:#8bebc5; border-color:#8bebc5; color:#10201b; font-weight:700 }
+button:focus-visible { outline:3px solid #fff; outline-offset:3px }
+button:disabled { opacity:.55; cursor:not-allowed }
+section { padding:1rem; margin-top:1.5rem; border:1px solid #4c5c74; border-radius:.4rem }
+#caption { white-space:pre-wrap; overflow-wrap:anywhere; margin:.4rem 0 }
+#latency { font-size:.85rem; color:#bdcce1; margin:0 }
+#status { font-weight:700 }

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parley Voice | Local-only preview</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/ui.js"></script>
+</head>
+<body>
+  <main>
+    <p class="label">LOCAL-ONLY PREVIEW</p>
+    <h1>Parley Voice</h1>
+    <p class="lede">Try a full-duplex conversation with your own local Fish backend. This page does not start the backend, download models, or run model tools.</p>
+    <p class="note">Microphone audio is sent only to the local backend at 127.0.0.1:8795. This client does not save recordings or transcripts. Run only a backend you have vetted.</p>
+    <p id="status" role="status">Idle</p>
+    <div class="actions">
+      <button id="start">Start call</button>
+      <button id="mute" disabled aria-pressed="false">Mute</button>
+      <button id="stop" disabled>End call</button>
+    </div>
+    <section aria-labelledby="caption-title">
+      <h2 id="caption-title">Live caption</h2>
+      <p id="caption">No audio response yet.</p>
+      <p id="latency"></p>
+    </section>
+  </main>
+</body>
+</html>
